@@ -6,7 +6,7 @@ B.Tech Computer Science & Engineering (Cloud Computing) student at MIT ADT Unive
 
 **Currently seeking:** Paid Cloud Engineering, AWS, DevOps, or Platform Engineering internships in Pune, hybrid, or remote.
 
-[Portfolio](https://vedantoncloud.github.io) · [GitHub](https://github.com/vedantoncloud) · [LinkedIn](https://www.linkedin.com/in/vedant-mishra-8b3987328/) · [Email](mailto:vedantmanikmishra@gmail.com)
+[Portfolio](https://vedantoncloud.github.io/vedant-mishra-portfolio/) · [GitHub](https://github.com/vedantoncloud) · [LinkedIn](https://www.linkedin.com/in/vedant-mishra-8b3987328/) · [Email](mailto:vedantmanikmishra@gmail.com)
 
 ---
 
